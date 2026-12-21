@@ -1,5 +1,7 @@
 # ♿ Accessible React Workshop
 
+**Author:** Piyush Sarin · [piyushsarin.pages.dev](https://piyushsarin.pages.dev/) · Workshop at React India 2025
+
 A comprehensive workshop and learning platform focused on building accessible React applications. This project demonstrates common accessibility issues and provides step-by-step solutions for developers to learn and practice accessibility best practices.
 
 ## 🎯 Overview
@@ -36,8 +38,8 @@ Learn more about accessibility-first development in this comprehensive video tut
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd accessible-react-workshop
+git clone https://github.com/piyushsarin-sib/a11y-react-workshop.git
+cd a11y-react-workshop
 
 # Install dependencies
 npm install
